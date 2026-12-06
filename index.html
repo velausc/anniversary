@@ -1,0 +1,3538 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Rift | Anniversary Event</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Marcellus&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css?v=3">
+</head>
+
+<body>
+
+<div class="league-client">
+
+    <!-- TOP CLIENT BAR -->
+    <header class="client-header">
+
+        <button class="play-button" data-page="home">
+            <span>PLAY</span>
+        </button>
+
+        <div class="riot-logo">◈</div>
+
+        <nav class="top-navigation">
+            <a href="#home" class="top-link active" data-page="home">HOME</a>
+            <a href="#profile" class="top-link" data-page="profile">PROFILE</a>
+            <a href="#collection" class="top-link" data-page="collection">COLLECTION</a>
+            <a href="#store" class="top-link" data-page="store">STORE</a>
+        </nav>
+
+        <div class="header-account">
+
+            <div class="currency">
+                <img src="assets/icons/blue-essence.png" alt="Blue Essence">
+                <span>9,999</span>
+            </div>
+
+            <div class="currency">
+                <img src="assets/icons/rp.png" alt="Riot Points">
+                <span>99,999</span>
+            </div>
+
+            <div class="account-profile">
+                <div class="friend-avatar yuumi-avatar">
+                    <img src="assets/champions/zeri-icon.png" alt="Summoner icon">
+                    <i></i>
+                </div>
+
+                <div>
+                    <strong>love yourz</strong>
+                    <small>Master 732 LP</small>
+                </div>
+            </div>
+
+            <button class="settings-icon" aria-label="Settings">⚙</button>
+
+        </div>
+
+    </header>
+
+
+    <!-- MAIN CLIENT BODY -->
+    <div class="client-body">
+
+        <!-- CENTRAL VIEWING AREA -->
+        <main class="viewing-area">
+            <!-- PORO HUNT COUNTER -->
+<div class="poro-hunt-counter" id="poro-hunt-counter" hidden>
+    <span class="poro-hunt-icon">🐾</span>
+
+    <div class="poro-hunt-progress">
+        <span class="poro-hunt-label">A LITTLE HUNT</span>
+        <span class="poro-hunt-count" id="poro-hunt-count">
+            0 / 7 POROS FOUND
+        </span>
+    </div>
+</div>
+
+<!-- PORO HUNT COMPLETION -->
+<div class="poro-hunt-complete" id="poro-hunt-complete" hidden>
+
+    <span class="poro-achievement-label"> SECRET ACHIEVEMENT UNLOCKED</span>
+
+    <div class="poro-achievement-icon">
+        <img src="assets/images/poro.png" alt="Poro">
+    </div>
+
+    <p>THE PORO PREDATOR</p>
+
+    <strong>6 / 6 POROS FOUND</strong>
+
+    <span class="poro-achievement-message">
+        Not even the brush was safe.
+    </span>
+
+    <span class="poro-achievement-subtext">
+        Your map awareness is suspiciously good.
+    </span>
+
+    <div class="poro-achievement-rank">
+        RANK: PORO GRANDMASTER · NO LP AWARDED
+    </div>
+    
+</div>
+            <!-- SECONDARY NAVIGATION -->
+            <nav class="secondary-nav">
+                <a href="#home" class="secondary-link active" data-page="home">OVERVIEW</a>
+                <a href="#event" class="secondary-link" data-page="event">ANNIVERSARY EVENT</a>
+                <a href="#missions" class="secondary-link" data-page="missions">MISSIONS</a>
+            </nav>
+
+
+            <!-- HOME PAGE -->
+            <section class="client-page active" id="page-home">
+
+                <!-- EVENT FEATURE WRAPPER -->
+<div class="event-feature-wrap">
+
+    <!-- HIDDEN PORO — BEHIND THE FRAME -->
+    <button
+        class="poro-hidden poro-frame"
+        data-poro="1"
+        type="button"
+        aria-label="Find hidden Poro"
+    >
+        <img src="assets/images/poro.png" alt="">
+    </button>
+
+    <!-- EVENT FEATURE -->
+    <section class="event-feature">
+        <div class="event-background"></div>
+                    <div class="event-shade"></div>
+
+                    <!-- DRAGON LANTERN DECORATIONS -->
+                    <div class="lantern-decoration lantern-left">
+                        <span class="lantern-string"></span>
+                        <span class="lantern-body"></span>
+                        <span class="lantern-tassel"></span>
+                    </div>
+                    <div class="lantern-decoration lantern-right">
+                        <span class="lantern-string"></span>
+                        <span class="lantern-body"></span>
+                        <span class="lantern-tassel"></span>
+                    </div>
+
+                    <div class="event-ornament ornament-top-left">❖</div>
+                    <div class="event-ornament ornament-top-right">❖</div>
+                    <div class="event-ornament ornament-bottom-left">❖</div>
+                    <div class="event-ornament ornament-bottom-right">❖</div>
+
+                    <div class="event-embers">
+                        <i></i><i></i><i></i><i></i><i></i>
+                        <i></i><i></i><i></i><i></i><i></i>
+                        <i></i><i></i><i></i><i></i><i></i>
+                    </div>
+
+
+                    <div class="event-content">
+
+                        <div class="event-label">
+                            <span class="event-dot"></span>
+                            SPECIAL EVENT
+                            <span class="event-divider">/</span>
+                            LIMITED TIME
+                        </div>
+
+                        <div class="event-title">
+                            <span>THREE MONTHS OF</span>
+                            <h1>US.</h1>
+                        </div>
+
+                        <div class="event-description">
+                            Three months. Countless memories.
+                            One little adventure made just for you.
+                        </div>
+
+                        <div class="event-details">
+                            <span>ANNIVERSARY EVENT</span>
+                            <span>✦</span>
+                            <span>2026</span>
+                        </div>
+
+                        <button class="event-button" data-page="missions">
+                            <span>ENTER EVENT</span>
+                            <span class="button-arrow">→</span>
+                        </button>
+
+                    </div>
+
+                    <div class="event-art-caption">
+                        <strong>DRAGON LANTERN ZERI</strong>
+                    </div>
+
+                    </section>
+</div>
+
+
+                <!-- EVENT PROGRESSION -->
+                <section class="event-progress" id="eventProgress">
+
+                    <div class="progress-heading">
+                        <div>
+                            <span class="section-kicker">YOUR ANNIVERSARY JOURNEY</span>
+                            <h2>Event progression</h2>
+                        </div>
+
+                        <span class="progress-count" id="progressCount">0 / 3 MISSIONS</span>
+                    </div>
+
+                    <div class="progress-track">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+
+                    <div class="progress-info">
+                        <span>COMPLETE MISSIONS TO UNLOCK YOUR REWARD</span>
+                        <span id="progressPercent">0%</span>
+                    </div>
+
+                </section>
+
+
+                <!-- FEATURED CONTENT -->
+                <section class="featured-grid" id="missions">
+
+                    <!-- FIRST CONTACT -->
+                    <article class="feature-card main-card">
+
+                        <div class="card-art card-memory"></div>
+
+                        <div class="card-content">
+                            <span class="card-kicker">MISSION 01</span>
+                            <h3>First Contact</h3>
+                            <p>Every adventure has a beginning.</p>
+
+                            <button class="card-link" data-page="mission-01">
+                                VIEW MISSION <span>→</span>
+                            </button>
+                        </div>
+
+                    </article>
+
+                    <!-- COLLECTION -->
+                    <article class="feature-card">
+
+                        <div class="card-art card-collection"></div>
+
+                        <div class="card-content">
+                            <span class="card-kicker">YOUR INVENTORY</span>
+                            <h3>Collection</h3>
+                            <p>Memories, clues and collected items.</p>
+
+                            <button class="card-link" data-page="collection">
+                                EXPLORE <span>→</span>
+                            </button>
+                        </div>
+
+                    </article>
+
+<!-- THE FIRST KEEPSAKE -->
+<article class="feature-card reward-card">
+
+    <div class="card-art card-reward"></div>
+
+    <div class="card-content">
+        <span class="card-kicker">FINAL REWARD</span>
+        <h3>Our First Keepsake</h3>
+        <p>Three missions brought us here.</p>
+
+        <button class="card-link" data-page="collection">
+            OPEN COLLECTION <span>→</span>
+        </button>
+    </div>
+
+</article>
+
+                </section>
+
+
+                <!-- NEWS -->
+                <section class="news-section">
+
+                    <div class="news-heading">
+                        <h2>Latest from the event</h2>
+                    </div>
+
+                    <div class="news-item">
+
+                        <div class="news-icon">✦</div>
+
+                        <div>
+                            <strong>A new adventure awaits</strong>
+                            <p>Three missions have been prepared for one special summoner.</p>
+                        </div>
+
+                        <span class="news-date">EVENT NEWS</span>
+
+                    </div>
+
+                </section>
+
+            </section>
+
+
+            <!-- PROFILE PAGE -->
+            <section class="client-page other-page" id="page-profile">
+
+                <div class="lol-profile">
+
+                    <div class="lol-profile-banner">
+
+                        <div class="lol-profile-banner-shade"></div>
+
+                        <div class="lol-profile-identity">
+
+                            <div class="lol-profile-icon-area">
+
+                                <div class="lol-profile-icon">
+                                    <img src="assets/champions/zeri-icon.png" alt="Summoner icon">
+                                </div>
+
+                                <img
+                                    class="lol-master-emblem"
+                                    src="assets/icons/master-emblem.webp"
+                                    alt="Master rank emblem"
+                                >
+
+                                <span class="lol-profile-level">51</span>
+
+                            </div>
+
+                            <div class="lol-profile-name">
+                                <span>SUMMONER</span>
+                                <h1>love yourz</h1>
+                                <p>The Spark of Zaun</p>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                  
+
+                    <div class="lol-profile-body">
+
+                        <div class="lol-profile-left">
+
+                            <!-- MOST PLAYED CHAMPIONS -->
+                            <article class="lol-profile-panel challenges-panel">
+                                <!-- HIDDEN PORO -->
+    <button
+        class="poro-hidden poro-profile"
+        data-poro="2"
+        type="button"
+        aria-label="Find hidden Poro"
+    >
+        <img src="assets/images/poro.png" alt="">
+    </button>
+                                <div class="lol-panel-heading">
+                                    <span>MOST PLAYED CHAMPIONS</span>
+                                    <span>›</span>
+                                </div>
+
+                                <div class="mastery-champions">
+
+                                    <div class="mastery-champion">
+                                        <img src="https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Zeri.png?image=c_crop,h_103,w_103,x_9,y_9/q_auto:good,f_webp,w_160,h_160&v=1623" alt="Zeri">
+                                        <strong>Zeri</strong>
+                                        <span>167,481 pts</span>
+                                    </div>
+
+                                    <div class="mastery-champion">
+                                        <img src="https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Syndra.png?image=c_crop,h_103,w_103,x_9,y_9/q_auto:good,f_webp,w_160,h_160&v=1623" alt="Syndra">
+                                        <strong>Syndra</strong>
+                                        <span>34,253 pts</span>
+                                    </div>
+
+                                    <div class="mastery-champion">
+                                        <img src="https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Leblanc.png?image=c_crop,h_103,w_103,x_9,y_9/q_auto:good,f_webp,w_160,h_160&v=1623" alt="LeBlanc">
+                                        <strong>LeBlanc</strong>
+                                        <span>29,036 pts</span>
+                                    </div>
+
+                                    <div class="mastery-champion">
+                                        <img src="https://opgg-static.akamaized.net/meta/images/lol/16.23.1/champion/Yunara.png?image=c_crop,h_103,w_103,x_9,y_9/q_auto:good,f_webp,w_160,h_160&v=1623" alt="Yunara">
+                                        <strong>Yunara</strong>
+                                        <span>22,215 pts</span>
+                                    </div>
+
+                                </div>
+
+                            </article>
+
+
+                            <!-- CHAMPION MASTERY -->
+                            <article class="lol-profile-panel mastery-panel">
+
+                                <div class="lol-panel-heading">
+                                    <span>CHAMPION MASTERY</span>
+                                    <span>›</span>
+                                </div>
+
+                                <div class="mastery-content">
+                                    <img src="assets/champions/zeri-icon.png" alt="Zeri">
+
+                                    <div>
+                                        <span>FAVOURITE CHAMPION</span>
+                                        <strong>ZERI</strong>
+                                    </div>
+                                </div>
+
+                            </article>
+                        </div>
+
+
+                        <!-- RANKED -->
+                        <article class="lol-profile-panel ranked-panel">
+
+                            <div class="lol-panel-heading">
+                                <span>RANKED SOLO / DUO</span>
+                                <span>›</span>
+                            </div>
+
+                            <div class="ranked-profile-content">
+
+                                <div class="ranked-profile-emblem">
+                                    <img src="assets/icons/master-emblem.webp" alt="Master rank emblem">
+                                </div>
+
+                                <div>
+                                    <span>SEASON RANK</span>
+                                    <h2>MASTER</h2>
+                                    <p>Ranked Solo / Duo</p>
+                                </div>
+
+                            </div>
+
+                            <div class="ranked-profile-stats">
+                                <div>
+                                    <strong>86</strong>
+                                    <span>WINS</span>
+                                </div>
+
+                                <div>
+                                    <strong>61</strong>
+                                    <span>LOSSES</span>
+                                </div>
+
+                                <div>
+                                    <strong>59%</strong>
+                                    <span>WIN RATE</span>
+                                </div>
+                            </div>
+
+                        </article>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+
+<!-- COLLECTION PAGE -->
+<section class="client-page other-page" id="page-collection">
+
+    <span class="section-kicker">YOUR INVENTORY</span>
+
+    <h2>Collection</h2>
+
+    <p>
+        Memories, clues and little pieces of our adventure
+        will be collected here.
+    </p>
+
+    <!-- COLLECTIBLE GRID -->
+    <!-- COLLECTIBLE GRID -->
+<div class="collection-grid">
+
+    <!-- MEMORY 001 — THE FIRST KEY -->
+    <button
+        class="collection-item locked"
+        id="summoners-key"
+        data-collectible="summoners-key"
+        disabled
+    >
+        <div class="collection-item-art">
+            <img
+                src="assets/icons/key.png"
+                alt="The First Key"
+            >
+            <span class="collection-rarity">LEGENDARY</span>
+        </div>
+
+        <div class="collection-item-info">
+            <span>MEMORY 001</span>
+            <strong>THE FIRST KEY</strong>
+            <small>First Contact · Mission 01</small>
+        </div>
+
+        <div class="collection-item-status" id="summoners-key-status">
+            <span>✧</span> LOCKED
+        </div>
+    </button>
+
+
+<!-- MEMORY 002 — THE MORELLONOMICON -->
+<div class="collection-item-wrap">
+
+    <div class="collection-item-art-wrap">
+
+        <button
+            class="poro-hidden poro-collection"
+            data-poro="3"
+            type="button"
+            aria-label="Find hidden Poro"
+        >
+            <img src="assets/images/poro.png" alt="">
+        </button>
+
+        <button
+            class="collection-item locked"
+            id="archives-book"
+            data-collectible="archives-book"
+            disabled
+        >
+            <div class="collection-item-art">
+
+                <img
+                    src="assets/icons/morellonomicon.jpg"
+                    alt="The Morellonomicon"
+                >
+
+                <span class="collection-rarity">LEGENDARY</span>
+
+            </div>
+
+            <div class="collection-item-info">
+                <span>MEMORY 002</span>
+                <strong>THE MORELLONOMICON</strong>
+                <small>The Archives · Mission 02</small>
+            </div>
+
+            <div class="collection-item-status" id="archives-book-status">
+                <span>✧</span> LOCKED
+            </div>
+        </button>
+
+    </div>
+
+</div>
+
+    <!-- FINAL REWARD — THE FIRST KEEPSAKE -->
+    <button
+        class="collection-item"
+        id="first-keepsake"
+        data-collectible="first-keepsake"
+        hidden
+    >
+        <div class="collection-item-art">
+            <img
+                src="assets/icons/True_Love_full.png"
+                alt="The First Keepsake"
+            >
+            <span class="collection-rarity">LEGENDARY</span>
+        </div>
+
+        <div class="collection-item-info">
+            <span>FINAL REWARD</span>
+            <strong>THE KEEPSAKE</strong>
+            <small>All Missions · A Story Worth Keeping</small>
+        </div>
+
+        <div class="collection-item-status" id="keepsake-status">
+            <span>✦</span> LOCKED
+        </div>
+    </button>
+
+</div>
+
+    <!-- SECRET ENTRANCE — STAYS INSIDE COLLECTION -->
+    <button class="classified-archive-entry" id="open-forbidden-quest">
+
+        <span class="classified-system-label">CLIENT SYSTEM</span>
+
+        <span class="classified-warning">UNKNOWN ENTRY DETECTED</span>
+
+        <span class="classified-message">
+            Archive entry 004 could not be identified.
+        </span>
+
+        <span class="classified-restriction">
+            ACCESS RESTRICTED · SOURCE UNKNOWN
+        </span>
+
+        <span class="classified-hint">
+            Perhaps it was never meant to be found.
+        </span>
+
+    </button>
+
+
+            </section>
+
+<!-- COLLECTIBLE 001 — THE FIRST KEEPSAKE -->
+    <div class="collectible-overlay" id="keepsake-overlay">
+
+        <button class="collectible-close" id="close-keepsake">
+            ✕
+        </button>
+
+        <div class="collectible-reveal">
+
+            <span class="reveal-kicker">LEGENDARY MEMORY · 001</span>
+
+            <h2>THE KEEPSAKE</h2>
+
+            <p class="reveal-date">
+                14 FEBRUARY 2024 · WHERE IT ALL BEGAN
+            </p>
+
+            <button class="keepsake-opening" id="open-keepsake">
+
+                <img
+                    src="assets/icons/True_Love_full.png"
+                    alt="The First Keepsake heart locket"
+                >
+
+                <span>CLICK TO REVEAL</span>
+
+            </button>
+
+            <div class="keepsake-letter" id="keepsake-letter">
+
+                
+<h3>TO MY FAVOURITE PERSON</h3>
+
+<div class="letter-content">
+
+    <p>
+        If someone had told me back then how much you would become a part of my life, I probably wouldn't have believed them.
+    </p>
+
+    <p>
+        It's funny to think about how something that started so simply could turn into something that means so much. At some point, without either of us really noticing, you became someone I wanted to tell everything to. Someone I look forward to talking to, someone who crosses my mind throughout the day, and someone whose presence has become a familiar and important part of my life.
+    </p>
+
+    <p>
+        We've collected so many little moments together. Conversations that went on for hours, random laughs, stupid jokes, familiar voices, late nights, and all the little things that somehow became our things.
+    </p>
+
+    <p>
+        And honestly, I think those are my favourite parts. Not necessarily the big moments, but the everyday ones. The times when we're just being ourselves, making each other laugh, teasing one another, or doing absolutely nothing particularly interesting but still enjoying each other's company.
+    </p>
+
+    <p>
+        I love how even the most ordinary conversations can turn into memories. How a random comment can make me laugh long after the conversation has ended. How little jokes become things only we understand. How certain moments might seem insignificant to anyone else, but somehow mean something to us.
+    </p>
+
+    <p>
+        I think that's one of the nicest things about having someone special in your life. You start collecting these little pieces of time without even realising it. And eventually, when you look back, you realise just how much there is to remember.
+    </p>
+
+    <p>
+        We've grown, changed, and experienced quite a lot along the way. We've had good days, difficult days, moments when everything felt easy, and moments when things weren't quite as simple. But all of those experiences have become part of our story. Not every moment has to be perfect to be worth remembering.
+    </p>
+
+    <p>
+        And somehow, we have all these memories that belong to us and nobody else. Little moments that might not mean much to anyone looking from the outside, but that I wouldn't trade because they're ours.
+    </p>
+
+    <p>
+        I made this little corner of the internet because I wanted to celebrate that. To collect some of our favourite moments, silly memories, and little pieces of us in one place. I wanted to create something that wasn't just another gift, but something you could explore, look back on, and hopefully keep as a reminder of everything we've shared.
+    </p>
+
+    <p>
+        Every little detail has a reason for being here. Some things might make you laugh, some might remind you of a particular moment, and others are simply there because they reminded me of you. I hope that as you go through everything, you can feel even a little of the thought and affection that went into making it.
+    </p>
+
+    <p>
+        I know a website can't possibly hold every conversation, every laugh, every memory, or every feeling. There are far too many of those, and some of the best ones probably haven't even happened yet. But I wanted to give at least a few of them a place to live, somewhere we can look back on and remember.
+    </p>
+
+    <p>
+        And I hope there will be so much more to add someday. More ridiculous jokes, more late-night conversations, more little traditions, more things that only make sense to us, and more memories that we won't even realise are special until we look back on them.
+    </p>
+
+    <p>
+        I hope that whenever you explore it, it makes you smile as much as making it has made me smile. I hope you find little details you weren't expecting, recognise things we've shared, and enjoy seeing all these pieces of our story gathered together.
+    </p>
+
+    <p>
+        Thank you for being you. Thank you for making me laugh, for sharing your time with me, for listening to my endless thoughts, and for becoming someone I can share so many little parts of my day with. Thank you for all the moments, both big and small, that have given me something to smile about.
+    </p>
+
+    <p>
+        I hope you know that you matter to me, not just because of the big things, but because of all the little ways you have become part of my life. Sometimes it's the simplest things that end up meaning the most, and I'm grateful for all the ones we've shared.
+    </p>
+
+    <p>
+        I don't know exactly what every chapter ahead of us will look like, but I know there are still so many things I'd love for us to experience, discover, laugh about, and remember together.
+    </p>
+
+    <p>
+        So, whenever you come back to this little place, I hope it reminds you of us. Of where we started, of all the little things we've collected along the way, and of how much more there is still waiting for us.
+    </p>
+
+    <p>
+        Here's to us, to the memories we've already made, to the ones still to come, and to all the little things that make us, well... us.
+    </p>
+
+</div>
+
+                <div class="letter-signature">
+                    <span>With love,</span>
+                    <strong>Karolina</strong>
+                </div>
+
+                <span class="letter-footer">
+                    THE RIFT · ANNIVERSARY EVENT
+                </span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- COLLECTIBLE 002 — THE MORELLONOMICON -->
+    <div class="collectible-overlay" id="archives-book-overlay">
+
+        <button
+    class="collectible-close"
+    id="close-archives-book"
+    hidden
+>
+    ✕
+</button>
+
+        <div class="collectible-reveal archives-book-reveal">
+
+            <span class="reveal-kicker">LEGENDARY MEMORY · 002</span>
+
+            <h2>THE MORELLONOMICON</h2>
+
+            <p class="reveal-date">
+                21 NOVEMBER 2026 · A COLLECTION OF MEMORIES
+            </p>
+
+            <!-- BOOK COVER -->
+            <div class="archives-book-opening" id="archives-book-opening">
+
+                <button
+                    type="button"
+                    class="keepsake-opening"
+                    id="open-archives-book"
+                >
+                    <img
+                        src="./assets/icons/morellonomicon.jpg"
+                        alt="The Morellonomicon"
+                    >
+
+                    <span>CLICK TO REVEAL</span>
+                </button>
+
+            </div>
+
+            <!-- BOOK CONTENT -->
+            <div class="archives-book-pages" id="archives-book-pages">
+
+                <!-- INTRODUCTION -->
+                <div class="archives-book-introduction">
+
+                    <span class="story-chapter">THE ARCHIVES · VOL. I</span>
+
+                    <h3>Fragments of Us</h3>
+
+                    <div class="story-divider"></div>
+
+                    <p>
+                        Not every memory needs a special occasion.
+                        Sometimes it's a screenshot, a random picture,
+                        a silly game, or a little moment that stayed with us.
+                    </p>
+
+                    <p>
+                        These are five fragments from our own little world.
+                        Nothing extraordinary, perhaps, but all worth keeping.
+                    </p>
+
+                </div>
+
+                <!-- ENTRY 01 -->
+                <article class="archives-book-entry">
+
+                    <span class="archives-entry-number">ARCHIVE ENTRY · 001</span>
+                    <h3>THE RED BULL DUO</h3>
+
+                    <img
+                        src="assets/images/archive-01.png"
+                        alt="A funny conversation about Roblox"
+                    >
+
+                    <p class="archives-entry-note">
+                        One tall, one short. Both Red Bulls. Somehow, that was his way of saying "us". I'll give you points for creativity.
+                    </p>
+
+                </article>
+
+                <!-- ENTRY 02 -->
+                <article class="archives-book-entry">
+
+                    <span class="archives-entry-number">ARCHIVE ENTRY · 002</span>
+                    <h3>HEAVY DUTY WORK</h3>
+
+                    <img
+                        src="assets/images/archive-02.png"
+                        alt="Playing Forklift Obby in Roblox"
+                    >
+
+                    <p class="archives-entry-note">
+                        Out of all the games we could have played, somehow we ended up
+                        driving forklifts around together. Not exactly a traditional
+                        date, but it was ours.
+                    </p>
+
+                </article>
+
+                <!-- ENTRY 03 -->
+                <article class="archives-book-entry">
+
+                    <span class="archives-entry-number">ARCHIVE ENTRY · 003</span>
+                    <h3>A LITTLE PIECE OF MY WORLD</h3>
+
+                    <img
+                        src="assets/images/archive-03.jpg"
+                        alt="A tree photographed during a walk"
+                    >
+
+                    <p class="archives-entry-note">
+                        Just an ordinary walk, a tree I wanted to show you,
+                        and another little piece of my day that I wanted to share.
+                        Somehow, even the smallest things became worth sending.
+                    </p>
+
+                </article>
+
+                <!-- ENTRY 04 -->
+                <article class="archives-book-entry">
+
+                    <span class="archives-entry-number">ARCHIVE ENTRY · 004</span>
+                    <h3>A GIFT FROM NATURE</h3>
+
+                    <img
+                        src="assets/images/archive-05.png"
+                        alt="A handmade rose crafted from a leaf"
+                    >
+
+                    <p class="archives-entry-note">
+                        A little rose made by hand, from something most people
+                        would simply walk past. A reminder that sometimes
+                        the nicest things are made from the simplest materials.
+                    </p>
+
+                </article>
+
+                <!-- ENTRY 05 -->
+                <article class="archives-book-entry">
+
+                    <span class="archives-entry-number">ARCHIVE ENTRY · 005</span>
+                    <h3>THE MASTER PROMOTION</h3>
+
+                    <img
+                        src="assets/images/archive-04.png"
+                        alt="League of Legends Master promotion"
+                    >
+
+                    <p class="archives-entry-note">
+                        Another account, another Master. You make it look easy.
+                        A little recognition for the achievement —
+                        congratulations, baby. You earned it.
+                    </p>
+
+                </article>
+
+                <!-- FINAL PAGE -->
+                <div class="archives-book-ending">
+
+                    <span class="letter-decoration">✦</span>
+                    <h3>END OF VOLUME I</h3>
+                    <div class="story-divider"></div>
+
+                    <p>
+                        Five little fragments, collected in one place.
+                        And plenty more memories still waiting to be made.
+                    </p>
+
+                    <span class="letter-footer">
+                        THE RIFT · ANNIVERSARY EVENT
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+   
+<!-- COLLECTIBLE 001 — THE FIRST KEY -->
+<div class="collectible-overlay" id="summoners-key-overlay">
+
+
+    <div class="collectible-reveal summoners-key-reveal">
+
+    <button
+        class="collectible-close"
+        id="close-summoners-key"
+        hidden
+    >
+        ✕
+    </button>
+        <span class="reveal-kicker">
+            MISSION REWARD · 001
+        </span>
+
+        <h2>THE FIRST KEY</h2>
+
+        <p class="reveal-date">
+            FIRST CONTACT · THE BEGINNING OF EVERYTHING
+        </p>
+
+        <!-- THE HEXTECH KEY -->
+        <div class="summoners-key-opening">
+
+            <button
+                type="button"
+                class="summoners-key-button"
+                id="open-summoners-key"
+            >
+
+                <div class="summoners-key-art">
+
+                    <img
+                        src="assets/icons/key.png"
+                        alt="The First Key"
+                    >
+
+
+                </div>
+
+                <span class="summoners-key-instruction">
+                    CLICK TO REVEAL
+                </span>
+
+            </button>
+
+        </div>
+
+        <!-- REVEALED CONTENT — WE WILL BUILD THIS LATER -->
+        
+<div
+    class="summoners-key-content"
+    id="summoners-key-content"
+    hidden
+>
+
+    <span class="reveal-kicker">
+        A MEMORY FROM THE BEGINNING
+    </span>
+
+
+    <h3>K + K</h3>
+
+    <p>
+        There was no grand introduction. No plan, no expectations,
+        no idea that a random conversation would become something
+        worth looking back on.
+    </p>
+
+    <p>
+        Just two people who happened to cross paths.
+    </p>
+
+    <p>
+        And somehow, that little moment became the first page
+        of a story neither of us knew we were starting.
+    </p>
+
+    <p>
+        This key marks that moment.
+    </p>
+
+    <p class="key-final-hint">
+        Perhaps you'll know what it opens when the time comes.
+    </p>
+
+</div>
+
+ </div>
+  </div>
+</section>
+
+
+<!-- STORE PAGE -->
+<section class="client-page other-page" id="page-store">
+
+    <div class="store-header">
+        <span class="section-kicker">SPECIAL COLLECTION</span>
+        <h2>Anniversary Store</h2>
+        <p>A handpicked collection of skins worthy of a place in our anniversary.</p>
+    </div>
+
+    <!-- FEATURED SELECTIONS -->
+    <div class="store-featured-section">
+        <span class="store-label">FEATURED SELECTIONS</span>
+
+        <div class="store-featured-grid">
+
+            <div class="store-featured-card-wrap">
+
+    <button
+        class="poro-hidden poro-store"
+        data-poro="5"
+        type="button"
+        aria-label="Find hidden Poro"
+    >
+        <img src="assets/images/poro.png" alt="">
+    </button>
+
+    <div class="store-featured-card">
+        <img src="assets/champions/dragon-lantern-zeri.jpg" alt="Dragon Lantern Zeri">
+        <div class="store-featured-info">
+            <span>YOUR PERSONAL FAVOURITE</span>
+            <h4>Dragon Lantern Zeri</h4>
+        </div>
+    </div>
+
+</div>
+
+            <div class="store-featured-card">
+                <img src="assets/champions/high-noon-lucian.webp" alt="High Noon Lucian">
+                <div class="store-featured-info">
+                    <span>EXCLUSIVE PICK</span>
+                    <h4>High Noon Lucian</h4>
+                </div>
+            </div>
+
+            <div class="store-featured-card">
+                <img src="assets/champions/T1-yunara.jpeg" alt="T1 Yunara">
+                <div class="store-featured-info">
+                    <span>FEATURED SKIN</span>
+                    <h4>T1 Yunara</h4>
+                </div>
+            </div>
+<div class="store-featured-card">
+                <img src="assets/champions/yuumi2.png" alt="T1 Yunara">
+                <div class="store-featured-info">
+                    <span>MY PERSONAL FAVOURITE</span>
+                    <h4>Heartseeker Yuumi</h4>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ALL SKINS -->
+    <div class="store-all-skins">
+        <span class="store-label">THE COLLECTION</span>
+
+        <div class="store-skin-grid">
+
+            <!-- Yunara -->
+            <div class="store-skin-card">
+                <img src="assets/champions/yunara.webp" alt="Spirit Blossom Springs Yunara">
+                <div class="store-skin-info">
+                    <span>EPIC</span>
+                    <h4>Spirit Blossom Springs Yunara</h4>
+                </div>
+            </div>
+
+            <div class="store-skin-card">
+                <img src="assets/champions/yuumi3.jpg" alt="T1 Yunara">
+                <div class="store-skin-info">
+                    <span>EPIC</span>
+                    <h4>Firecracker Yuumi</h4>
+                </div>
+            </div>
+ <div class="store-skin-card">
+                <img src="assets/champions/Zeri_WinterWonderSkin.jpg" alt="T1 Yunara">
+                <div class="store-skin-info">
+                    <span>LEGENDARY</span>
+                    <h4>Winter Wonder Zeri</h4>
+                </div>
+            </div>
+             <div class="store-skin-card">
+                <img src="assets/champions/rmd35yn63jc61.jpg" alt="T1 Yunara">
+                <div class="store-skin-info">
+                    <span>EPIC</span>
+                    <h4>Withered Rose Syndra</h4>
+                </div>
+            </div>
+             <div class="store-skin-card">
+                <img src="assets/champions/voltage-calculus-zeri-wild-rift-skin-splash-art-v0-ff1wwgd49hph1.webp" alt="T1 Yunara">
+                <div class="store-skin-info">
+                    <span>EPIC</span>
+                    <h4>Voltage Calculus Zeri</h4>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+
+
+            <!-- MISSIONS PAGE -->
+            <section class="client-page other-page" id="page-missions">
+
+                <span class="section-kicker">SPECIAL EVENT</span>
+
+                <h2>Mission Board</h2>
+
+                <p>Three missions. One anniversary. One final reward.</p>
+
+                <div class="mission-list">
+
+                    <article class="mission-entry" data-page="mission-01">
+                        <span class="mission-number">01</span>
+
+                        <div>
+                            <strong>FIRST CONTACT</strong>
+                            <small>Every adventure has a beginning.</small>
+                        </div>
+
+                        <span class="mission-status">AVAILABLE</span>
+                    </article>
+
+
+                    <article class="mission-entry locked" data-page="mission-02">
+                        <span class="mission-number">02</span>
+
+                        <div>
+                            <strong>THE ARCHIVES</strong>
+                            <small>Some memories are worth keeping.</small>
+                        </div>
+
+                        <span class="mission-status">LOCKED</span>
+                    </article>
+
+
+                    <article class="mission-entry locked poro-mission-entry" data-page="mission-03">
+
+    <span class="mission-number">03</span>
+
+    <div class="mission-entry-content">
+        <strong>THE DUO</strong>
+        <small>Two players. One team.</small>
+    </div>
+
+    <span class="mission-status">LOCKED</span>
+
+</article>
+
+                </div>
+
+            </section>
+
+
+            <!-- MISSION 01 PAGE -->
+            <section class="client-page other-page" id="page-mission-01">
+
+                <div class="mission-detail">
+
+                    <!-- MISSION HEADER -->
+                    <div class="mission-detail-header">
+
+                        <button class="mission-back-button" data-page="missions">
+                            ← BACK TO MISSIONS
+                        </button>
+
+                        <span class="section-kicker">SPECIAL EVENT · MISSION 01</span>
+                        <h2>FIRST CONTACT</h2>
+                        <p>Every adventure has a beginning.</p>
+
+                    </div>
+
+
+                    <!-- OBJECTIVES SCREEN -->
+                    <div class="mission-screen active" id="mission-objectives-screen">
+
+                        <div class="mission-hero">
+
+                            <div class="mission-hero-overlay"></div>
+                            <button
+    class="poro-hidden poro-mission-hero"
+    data-poro="4"
+    type="button"
+    aria-label="Find hidden Poro"
+>
+    <img src="assets/images/poro.png" alt="">
+</button>
+                            <div class="mission-hero-content">
+                                <span>CHAPTER ONE</span>
+
+                                <h3>First Contact</h3>
+
+                                <p>
+                                    Every adventure has a beginning.
+                                    It's time to return to ours.
+                                </p>
+
+                                <span class="mission-hero-label">
+                                    EVERY STORY STARTS SOMEWHERE
+                                </span>
+                            </div>
+
+                        </div>
+
+
+                        <!-- MISSION OBJECTIVES -->
+                        <div class="mission-objectives">
+
+                            <div class="mission-objective-heading">
+                                <span>MISSION OBJECTIVES</span>
+                                <span>0 / 3 COMPLETED</span>
+                            </div>
+
+                            <div class="mission-stage-list">
+
+                                <article class="mission-stage active" data-mission-open="1">
+                                    <span class="stage-number">01</span>
+
+                                    <div>
+                                        <strong>THE BEGINNING</strong>
+                                        <small>Return to the earliest days.</small>
+                                    </div>
+
+                                    <span class="stage-status">AVAILABLE</span>
+                                </article>
+
+
+                                <article class="mission-stage locked" data-mission-open="2">
+                                    <span class="stage-number">02</span>
+
+                                    <div>
+                                        <strong>LOST IN THE MESSAGES</strong>
+                                        <small>How much do you remember?</small>
+                                    </div>
+
+                                    <span class="stage-status">LOCKED</span>
+                                </article>
+
+
+                                <article class="mission-stage locked" data-mission-open="3">
+                                    <span class="stage-number">03</span>
+
+                                    <div>
+                                        <strong>NO FILTER</strong>
+                                        <small>Some conversations have no limits.</small>
+                                    </div>
+
+                                    <span class="stage-status">LOCKED</span>
+                                </article>
+
+                            </div>
+
+                        </div>
+
+
+                       <div class="mission-reward-preview">
+
+    <img
+        src="assets/icons/key.png"
+        alt="The First Keepsake"
+        class="mission-reward-image"
+    >
+
+       <div class="reward-details">
+        <strong>FIRST CONTACT</strong>
+        <small>Exclusive anniversary collectible</small>
+    </div>
+
+</div>
+
+</div>
+
+                    
+
+
+                    <!-- OBJECTIVE 01 — THE BEGINNING -->
+                    <div class="mission-screen" id="mission-story-1">
+
+                        <div class="mission-story-panel">
+
+                            <span class="story-chapter">
+                                CHAPTER ONE · THE BEGINNING
+                            </span>
+
+                            <h3>A Random Match</h3>
+
+                            <div class="story-divider"></div>
+
+                            <p>It started with a match on ChitChat.</p>
+
+                            <p>
+                                Maybe it was the Discord tag that caught our attention.
+                                Maybe it was just coincidence.
+                            </p>
+
+                            <p>Either way, two strangers decided to talk.</p>
+
+                            <p>
+                                And somehow, that conversation became something worth remembering.
+                            </p>
+
+
+                            <!-- PERSONAL QUESTION -->
+                            <div class="mission-answer-section">
+
+                                <span class="story-chapter">
+                                    A LITTLE TRIP BACK IN TIME
+                                </span>
+
+                                <h4>What was your first impression of me?</h4>
+
+                                <p>
+                                    Think back to those first conversations.
+                                    What did you think of me when we first started talking?
+                                </p>
+
+                                <form id="first-impression-form">
+
+                                    <textarea
+                                        id="first-impression-answer"
+                                        name="answer"
+                                        placeholder="I remember thinking..."
+                                        required
+                                        minlength="2"
+                                        rows="5"
+                                    ></textarea>
+
+                                    <button type="submit" class="story-next-button">
+                                        SAVE &amp; COMPLETE <span>→</span>
+                                    </button>
+
+                                    <p id="first-impression-status" aria-live="polite"></p>
+
+                                </form>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- OBJECTIVE 01 COMPLETION -->
+                        <div class="mission-completion-panel" id="first-contact-completion">
+
+                            <span class="story-chapter">
+                                FIRST CONTACT · OBJECTIVE 01
+                            </span>
+
+                            <h3>Objective Completed</h3>
+
+                            <div class="story-divider"></div>
+
+                            <p class="completion-message">
+                                One conversation. Two strangers.
+                                A story that was only beginning.
+                            </p>
+
+                            <button class="story-next-button" data-mission-completion-back>
+                                RETURN TO OBJECTIVES <span>→</span>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- OBJECTIVE 02 — LOST IN THE MESSAGES -->
+                    <div class="mission-screen" id="mission-story-2">
+
+
+                        <!-- QUIZ SCREEN -->
+                        <div class="mission-story-panel archive-quiz-panel">
+
+                            <span class="story-chapter">
+                                CHAPTER TWO · LOST IN THE MESSAGES
+                            </span>
+
+                            <h3>The First Conversation</h3>
+
+                            <div class="story-divider"></div>
+
+                            <p>14 February 2024. 01:22.</p>
+
+                            <p>
+                                It began with a little attitude, a few questionable jokes,
+                                and two strangers getting to know each other.
+                            </p>
+
+                            <p>
+                                Let's see how much of that first conversation you remember.
+                            </p>
+
+
+                            <div class="archive-questions">
+
+                                <div class="archive-question" data-question="1">
+                                    <span class="archive-question-number">QUESTION 01 / 03</span>
+
+                                    <h4>What was the first thing I called you?</h4>
+
+                                    <div class="archive-answers">
+                                        <button type="button" class="archive-answer" data-answer="correct">Noob</button>
+                                        <button type="button" class="archive-answer" data-answer="wrong">Bronzey</button>
+                                        <button type="button" class="archive-answer" data-answer="wrong">Rookie</button>
+                                    </div>
+                                </div>
+
+
+                                <div class="archive-question" data-question="2">
+                                    <span class="archive-question-number">QUESTION 02 / 03</span>
+
+                                    <h4>What did I ask you after I said "No"?</h4>
+
+                                    <div class="archive-answers">
+                                        <button type="button" class="archive-answer" data-answer="wrong">What rank are you?</button>
+                                        <button type="button" class="archive-answer" data-answer="correct">What's ur name?</button>
+                                        <button type="button" class="archive-answer" data-answer="wrong">Where are you from?</button>
+                                    </div>
+                                </div>
+
+
+                                <div class="archive-question" data-question="3">
+                                    <span class="archive-question-number">QUESTION 03 / 03</span>
+
+                                    <h4>Who did you assume my Valorant duo was?</h4>
+
+                                    <div class="archive-answers">
+                                        <button type="button" class="archive-answer" data-answer="correct">My boyfriend</button>
+                                        <button type="button" class="archive-answer" data-answer="wrong">My brother</button>
+                                        <button type="button" class="archive-answer" data-answer="wrong">My best friend</button>
+                                    </div>
+                                </div>
+
+                            </div>
+
+                            <p id="archive-quiz-status" aria-live="polite"></p>
+
+                            <button type="button" class="story-next-button" id="archive-check-button">
+                                CHECK ANSWERS <span>→</span>
+                            </button>
+
+                        </div>
+
+
+                        <!-- OBJECTIVE 02 COMPLETION -->
+                        <div class="mission-completion-panel" id="archive-completion-panel">
+
+                            <span class="story-chapter">
+                                LOST IN THE MESSAGES · OBJECTIVE 02
+                            </span>
+
+                            <h3>Memory Unlocked</h3>
+
+                            <div class="story-divider"></div>
+
+                            <p class="completion-message">
+                                Three little details from the beginning.
+                                Somehow, they became part of your story.
+                            </p>
+
+                            <div class="archive-transcript">
+
+                                <span class="story-chapter">FROM THE ORIGINAL ARCHIVE</span>
+
+                                <p><strong>vel:</strong> Noob</p>
+                                <p><strong>k:</strong> pipe down bronzey</p>
+                                <p><strong>vel:</strong> No</p>
+                                <p><strong>vel:</strong> What's ur name</p>
+                                <p><strong>k:</strong> kato hbu</p>
+                                <p><strong>vel:</strong> OOO ON K MY NAME IS KAROLINA</p>
+                                <p><strong>k:</strong> OHH let's go</p>
+                                <p><strong>vel:</strong> Real</p>
+
+                                <div class="story-divider"></div>
+
+                                <p><strong>k:</strong> that gotta be ur bf or smth</p>
+                                <p><strong>vel:</strong> It's a girl 😭😭😭</p>
+                                <p><strong>k:</strong> OHHHHH hahhahah</p>
+                                <p><strong>vel:</strong> She's my bff</p>
+                                <p><strong>k:</strong> i assumed wrong</p>
+
+                                <span class="archive-date">14 FEBRUARY 2024 · 01:22–01:27</span>
+
+                            </div>
+
+                            <button class="story-next-button" data-mission-back>
+                                RETURN TO OBJECTIVES <span>→</span>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- OBJECTIVE 03 — NO FILTER -->
+                    <div class="mission-screen" id="mission-story-3">
+
+
+                        <div class="mission-story-panel archive-memory-panel">
+
+                            <span class="story-chapter">
+                                CHAPTER THREE · NO FILTER
+                            </span>
+
+                            <h3>Some Things Are Better Left in the Archives</h3>
+
+                            <div class="story-divider"></div>
+
+                            <p>
+                                Some conversations take a while to get comfortable.
+                                Ours apparently didn't.
+                            </p>
+
+                            <p>
+                                Three messages. Three little memories.
+                                Absolutely no filter.
+                            </p>
+
+
+                            <div class="archive-memory-list">
+
+                                <!-- ENTRY 01 -->
+                                <details class="archive-memory-card" data-archive-entry="1">
+
+                                    <summary>
+                                        <span class="archive-memory-number">01</span>
+
+                                        <span class="archive-memory-heading">
+                                            <strong>THE ICEBREAKER</strong>
+                                            <small>14 FEBRUARY 2024 · 01:22</small>
+                                        </span>
+
+                                        <span class="archive-memory-open">+</span>
+                                    </summary>
+
+                                    <div class="archive-memory-content">
+
+                                        <span class="archive-memory-label">ORIGINAL DISCORD MESSAGE</span>
+
+                                        <div class="archive-message">
+                                            <p><strong>vel:</strong> Noob</p>
+                                            <p><strong>k:</strong> pipe down bronzey</p>
+                                        </div>
+
+                                        <p class="archive-memory-comment">
+                                            And that, apparently, was a perfectly reasonable
+                                            way to introduce ourselves.
+                                        </p>
+
+                                    </div>
+
+                                </details>
+
+
+                                <!-- ENTRY 02 -->
+                                <details class="archive-memory-card" data-archive-entry="2">
+
+                                    <summary>
+                                        <span class="archive-memory-number">02</span>
+
+                                        <span class="archive-memory-heading">
+                                            <strong>NO SHAME</strong>
+                                            <small>14 FEBRUARY 2024 · 02:17</small>
+                                        </span>
+
+                                        <span class="archive-memory-open">+</span>
+                                    </summary>
+
+                                    <div class="archive-memory-content">
+
+                                        <span class="archive-memory-label">ORIGINAL DISCORD MESSAGE</span>
+
+                                        <div class="archive-message">
+                                            <p><strong>k:</strong> i wouldn’t mind u being on ur knees for me</p>
+                                        </div>
+
+                                        <p class="archive-memory-comment">
+                                            Some people really don't believe in easing
+                                            into a conversation.
+                                        </p>
+
+                                    </div>
+
+                                </details>
+
+
+                                <!-- ENTRY 03 -->
+                                <details class="archive-memory-card" data-archive-entry="3">
+
+                                    <summary>
+                                        <span class="archive-memory-number">03</span>
+
+                                        <span class="archive-memory-heading">
+                                            <strong>SOMEHOW, STILL TALKING</strong>
+                                            <small>17 FEBRUARY 2024 · 00:13</small>
+                                        </span>
+
+                                        <span class="archive-memory-open">+</span>
+                                    </summary>
+
+                                    <div class="archive-memory-content">
+
+                                        <span class="archive-memory-label">ORIGINAL DISCORD MESSAGE</span>
+
+                                        <div class="archive-message">
+                                            <p><strong>k:</strong> i want u nude right infront of me</p>
+                                            <p><strong>vel:</strong> why do i look so autistic on roblox</p>
+                                        </div>
+
+                                        <p class="archive-memory-comment">
+                                            He was shooting his shot. I was busy investigating my Roblox appearance.
+                                        </p>
+
+                                    </div>
+
+                                </details>
+
+                            </div>
+
+
+                            <p id="archive-memory-status" aria-live="polite">
+                                0 / 3 ARCHIVES DISCOVERED
+                            </p>
+
+                        </div>
+
+
+                        <!-- OBJECTIVE 03 COMPLETION -->
+                        <div class="mission-completion-panel" id="archive-memory-completion" hidden>
+
+                            <span class="story-chapter">
+                                NO FILTER · OBJECTIVE 03
+                            </span>
+
+                            <h3>Archive Complete</h3>
+
+                            <div class="story-divider"></div>
+
+                            <p class="completion-message">
+                                From questionable introductions to inside jokes
+                                that somehow lasted for years.
+                                Some conversations really do become memories.
+                            </p>
+
+                            <button class="story-next-button" data-mission-back>
+                                RETURN TO OBJECTIVES <span>→</span>
+                            </button>
+
+                        </div>
+
+
+                        <!-- MISSION 01 COMPLETION -->
+                        <div class="mission-completion-panel" id="first-contact-mission-completion" hidden>
+
+                            <span class="story-chapter">
+                                EVENT MILESTONE · MISSION 01
+                            </span>
+
+                            <h3>First Contact Complete</h3>
+
+                            <div class="story-divider"></div>
+
+                            <p class="completion-message">
+                                It started with a random conversation.
+                                Neither of us knew where it would lead,
+                                but somehow, we're still here.
+                                And now, the beginning has a place in our collection.
+                            </p>
+
+
+                            <div class="mission-collectible-reward">
+    <span class="collectible-unlock-label">EXCLUSIVE COLLECTIBLE UNLOCKED</span>
+    <img src="assets/icons/key.png" alt="The First Key">
+</div>
+
+
+                            <button class="story-next-button" data-mission-back>
+                                RETURN TO OBJECTIVES <span>→</span>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- MISSION 02 — THE ARCHIVES -->
+            <section class="client-page other-page" id="page-mission-02">
+
+                <div class="mission-detail">
+
+                    <!-- MISSION HEADER -->
+                    <div class="mission-detail-header">
+
+                        <button class="mission-back-button" data-page="missions">
+                            ← BACK TO MISSIONS
+                        </button>
+
+                        <span class="section-kicker">SPECIAL EVENT · MISSION 02</span>
+                        <h2>THE ARCHIVES</h2>
+                        <p>Some memories deserve to be found again.</p>
+
+                    </div>
+
+
+                    <!-- OBJECTIVES SCREEN -->
+                    <div class="mission-screen active" id="mission-02-objectives-screen">
+
+                        <div class="mission-hero">
+
+                            <div class="mission-hero-overlay"></div>
+
+                            <div class="mission-hero-content">
+                                <span>CHAPTER TWO</span>
+                                <h3>Fragments of the Past</h3>
+
+                                <p>
+                                    Conversations, little details, and moments
+                                    scattered across time. Some things may be
+                                    forgotten, but the archives remember.
+                                </p>
+
+                                <span class="mission-hero-label">
+                                    EVERY MEMORY HAS A PLACE
+                                </span>
+                            </div>
+
+                        </div>
+
+
+                        <!-- MISSION OBJECTIVES -->
+                        <div class="mission-objectives">
+
+                            <div class="mission-objective-heading">
+                                <span>MISSION OBJECTIVES</span>
+                                <span>0 / 2 COMPLETED</span>
+                            </div>
+
+                            <div class="mission-stage-list">
+
+                                <article class="mission-stage" data-mission-02-open="1">
+
+                                    <span class="stage-number">01</span>
+
+                                    <div>
+                                        <strong>LOST FRAGMENTS</strong>
+                                        <small>Recover the missing pieces of old conversations.</small>
+                                    </div>
+
+                                    <span class="stage-status">AVAILABLE</span>
+
+                                </article>
+
+
+                                <article class="mission-stage locked" data-mission-02-open="2">
+
+                                    <span class="stage-number">02</span>
+
+                                    <div>
+                                        <strong>THE TIMELINE</strong>
+                                        <small>Put your memories back in order.</small>
+                                    </div>
+
+                                    <span class="stage-status">LOCKED</span>
+
+                                </article>
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="mission-reward-preview">
+
+    <img
+        src="assets/icons/morellonomicon.jpg"
+        alt="The Archives"
+        class="mission-reward-image"
+    >
+
+    <div class="reward-details">
+        <strong>THE ARCHIVES</strong>
+        <small>Exclusive anniversary collectible</small>
+    </div>
+
+</div>
+
+                    </div>
+
+
+                   
+
+<!-- OBJECTIVE 01 — THE PICTURE ARCHIVE -->
+<div class="mission-screen" id="mission-02-story-1">
+
+
+    <div class="mission-story-panel picture-archive-panel">
+
+        <span class="story-chapter">
+            CHAPTER TWO · THE PICTURE ARCHIVE
+        </span>
+
+        <h3>A Picture Is Worth a Thousand Memories</h3>
+
+        <div class="story-divider"></div>
+
+        <p>
+            Some memories are hidden in conversations.
+            Others are captured in a single picture.
+        </p>
+
+        <p>
+            These fragments have been recovered from the archives.
+            Take a closer look and see how much you remember.
+        </p>
+
+        <div class="picture-archive-heading">
+            <div>
+                <span class="picture-archive-kicker">RECOVERED COLLECTION</span>
+                <h4>Fragments of Us</h4>
+            </div>
+
+            <span class="picture-archive-count">00 / 03 RECOVERED</span>
+        </div>
+
+
+        <!-- PICTURE 01 — ROBLOX CONVERSATION -->
+        <div class="picture-challenge picture-note" data-picture="1">
+
+            <div class="picture-challenge-header">
+                <span>THE REDBULL DUO</span>
+                <span>ARCHIVE IMAGE · 001</span>
+            </div>
+
+            <div class="picture-challenge-image">
+                <img src="assets/images/archive-01.png"
+                     alt="A funny conversation about Roblox">
+            </div>
+
+            <div class="picture-challenge-content">
+
+                <span class="picture-question-label">ARCHIVE NOTE</span>
+
+                <h4>Apparently, two cans of Red Bull were enough to represent us.</h4>
+
+<p class="picture-note-text">
+    One taller, one shorter. Your words, not mine.
+</p>
+
+            </div>
+
+        </div>
+
+
+        <!-- PICTURE 02 — FORKLIFT OBBY -->
+        <div class="picture-challenge" data-picture="2">
+
+            <div class="picture-challenge-header">
+                <span>HEAVY DUTY WORK</span>
+                <span>ARCHIVE IMAGE · 002</span>
+            </div>
+
+            <div class="picture-challenge-image">
+                <img src="assets/images/archive-02.png"
+                     alt="Forklift Obby in Roblox">
+            </div>
+
+            <div class="picture-challenge-content">
+
+                <span class="picture-question-label">CAN YOU REMEMBER?</span>
+
+                <h4>What was the name of the Roblox game we used to play together?</h4>
+
+                <textarea
+                    class="picture-answer-input"
+                    data-picture-answer="2"
+                    placeholder="Try to remember..."
+                    rows="3"
+                ></textarea>
+
+                <button type="button"
+                        class="picture-submit-button"
+                        data-picture-submit="2">
+                    SUBMIT MEMORY <span>→</span>
+                </button>
+
+                <p class="picture-feedback" aria-live="polite"></p>
+
+            </div>
+
+        </div>
+
+
+        <!-- PICTURE 03 — THE TREE -->
+        <div class="picture-challenge" data-picture="3">
+
+            <div class="picture-challenge-header">
+                <span>A LITTLE PIECE OF MY WORLD</span>
+                <span>ARCHIVE IMAGE · 003</span>
+            </div>
+
+            <div class="picture-challenge-image">
+                <img src="assets/images/archive-03.jpg"
+                     alt="A tree photographed during a walk">
+            </div>
+
+            <div class="picture-challenge-content">
+
+                <span class="picture-question-label">CAN YOU REMEMBER?</span>
+
+                <h4>What was I doing when I took this picture?</h4>
+
+                <textarea
+                    class="picture-answer-input"
+                    data-picture-answer="3"
+                    placeholder="Try to remember..."
+                    rows="3"
+                ></textarea>
+
+                <button type="button"
+                        class="picture-submit-button"
+                        data-picture-submit="3">
+                    SUBMIT MEMORY <span>→</span>
+                </button>
+
+                <p class="picture-feedback" aria-live="polite"></p>
+
+            </div>
+
+        </div>
+
+
+        <!-- PICTURE 04 — MASTER PROMOTION -->
+        <div class="picture-challenge picture-note" data-picture="4">
+
+            <div class="picture-challenge-header">
+                <span>THE MASTER PROMOTION</span>
+                <span>ARCHIVE IMAGE · 004</span>
+            </div>
+
+            <div class="picture-challenge-image">
+                <img src="assets/images/archive-04.png"
+                     alt="League of Legends Master promotion">
+            </div>
+
+            <div class="picture-challenge-content">
+
+                <span class="picture-question-label">ARCHIVE NOTE</span>
+
+                <h4>Someone's been busy climbing the ranked ladder lately...</h4>
+
+                <p class="picture-note-text">
+                    A little recognition for the grind. Congratulations, baby.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- PICTURE 05 — LEAF ROSE -->
+        <div class="picture-challenge" data-picture="5">
+
+            <div class="picture-challenge-header">
+                <span>A GIFT FROM NATURE</span>
+                <span>ARCHIVE IMAGE · 005</span>
+            </div>
+
+            <div class="picture-challenge-image">
+                <img src="assets/images/archive-05.png"
+                     alt="A handmade rose crafted from a leaf">
+            </div>
+
+            <div class="picture-challenge-content">
+
+                <span class="picture-question-label">FINAL MEMORY</span>
+
+                <h4>What did I make this rose out of?</h4>
+
+                <textarea
+                    class="picture-answer-input"
+                    data-picture-answer="5"
+                    placeholder="Try to remember..."
+                    rows="3"
+                ></textarea>
+
+                <button type="button"
+                        class="picture-submit-button"
+                        data-picture-submit="5">
+                    SUBMIT MEMORY <span>→</span>
+                </button>
+
+                <p class="picture-feedback" aria-live="polite"></p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- OBJECTIVE 01 COMPLETION -->
+    <div class="mission-completion-panel"
+         id="mission-02-fragments-completion"
+         hidden>
+
+        <span class="story-chapter">
+            THE PICTURE ARCHIVE · OBJECTIVE 01
+        </span>
+
+        <h3>Memories Recovered</h3>
+
+        <div class="story-divider"></div>
+
+        <p class="completion-message">
+            Five pictures. Five little pieces of your story.
+            The memories have been recovered.
+        </p>
+
+        <button class="story-next-button" data-mission-02-completion-back>
+            RETURN TO OBJECTIVES <span>→</span>
+        </button>
+
+    </div>
+
+</div>
+
+
+
+                    <!-- OBJECTIVE 02 — THE TIMELINE -->
+                    <div class="mission-screen" id="mission-02-story-2">
+
+
+
+                        <div class="mission-story-panel">
+
+                            <span class="story-chapter">CHAPTER TWO · THE TIMELINE</span>
+
+                            <h3>Every Moment Has Its Place</h3>
+
+                            <div class="story-divider"></div>
+
+                            <p>
+                                A conversation here, a memory there. Time has passed,
+                                but some moments are still worth remembering.
+                            </p>
+
+                            <p>
+                                Your task is to piece together the timeline of our story.
+From the first conversations to the little moments that
+became memories along the way.
+                            </p>
+
+                            <p class="timeline-intro-highlight">
+                                Five memories. Five dates. One correct order.
+                            </p>
+
+
+                            
+<div id="mission-02-timeline-container">
+
+    <div class="timeline-instructions">
+        <span class="timeline-section-label">✦ ARCHIVE RECONSTRUCTION</span>
+        <h4>Restore the Timeline</h4>
+        <p>
+            Five pictures have been recovered from the archives,
+            but their order has been lost.
+        </p>
+        <p>
+            Select a picture, then choose where it belongs in
+            the timeline. Start with the earliest memory.
+        </p>
+</div>
+<div class="timeline-how-to">
+
+    <span>✦ HOW TO REBUILD THE TIMELINE</span>
+
+    <p>
+        <strong>1.</strong> Click a picture to select it.
+    </p>
+
+    <p>
+        <strong>2.</strong> Click a timeline slot to place it.
+    </p>
+
+    <p>
+        <strong>3.</strong> To move a picture, select it again and choose another slot.
+    </p>
+
+    <p>
+        <strong>4.</strong> To remove a picture, simply click its occupied slot.
+    </p>
+
+</div>
+
+
+    <div class="timeline-challenge">
+
+        <div class="timeline-progress">
+            <div>
+                <span class="timeline-section-label">YOUR PROGRESS</span>
+                <strong>THE ORDER OF EVENTS</strong>
+            </div>
+
+            <span id="timeline-count">0 / 5 PLACED</span>
+        </div>
+
+
+        <!-- TIMELINE SLOTS -->
+
+        <div id="timeline-slots">
+
+            <button class="timeline-slot" data-slot="1" type="button">
+                <span class="timeline-slot-number">01</span>
+                <div class="timeline-slot-content">
+                    <strong>FIRST IN THE STORY</strong>
+                    <small>Choose a memory...</small>
+                </div>
+                <span class="timeline-slot-status">EMPTY</span>
+            </button>
+
+            <button class="timeline-slot" data-slot="2" type="button">
+                <span class="timeline-slot-number">02</span>
+                <div class="timeline-slot-content">
+                    <strong>SECOND IN THE STORY</strong>
+                    <small>Choose a memory...</small>
+                </div>
+                <span class="timeline-slot-status">EMPTY</span>
+            </button>
+
+            <button class="timeline-slot" data-slot="3" type="button">
+                <span class="timeline-slot-number">03</span>
+                <div class="timeline-slot-content">
+                    <strong>THIRD IN THE STORY</strong>
+                    <small>Choose a memory...</small>
+                </div>
+                <span class="timeline-slot-status">EMPTY</span>
+            </button>
+
+            <button class="timeline-slot" data-slot="4" type="button">
+                <span class="timeline-slot-number">04</span>
+                <div class="timeline-slot-content">
+                    <strong>FOURTH IN THE STORY</strong>
+                    <small>Choose a memory...</small>
+                </div>
+                <span class="timeline-slot-status">EMPTY</span>
+            </button>
+
+            <button class="timeline-slot" data-slot="5" type="button">
+                <span class="timeline-slot-number">05</span>
+                <div class="timeline-slot-content">
+                    <strong>LAST IN THE STORY</strong>
+                    <small>Choose a memory...</small>
+                </div>
+                <span class="timeline-slot-status">EMPTY</span>
+            </button>
+
+        </div>
+
+
+        <!-- AVAILABLE PICTURES -->
+
+        <div class="timeline-memory-pool">
+
+            <div class="timeline-pool-heading">
+                <div>
+                    <span class="timeline-section-label">RECOVERED FRAGMENTS</span>
+                    <h4>Available Memories</h4>
+                </div>
+
+                <span class="timeline-pool-count">05 FRAGMENTS</span>
+            </div>
+
+
+            <div class="timeline-memory-grid">
+
+                <!-- SHUFFLED: 04 -->
+
+                <button class="timeline-memory" data-memory="4" type="button">
+                    <span class="timeline-memory-number">FRAGMENT 04</span>
+                    <img src="assets/images/archive-04.png" alt="Master promotion screenshot">
+                    <strong>THE MASTER PROMOTION</strong>
+                    <span class="timeline-memory-arrow">↗</span>
+                </button>
+
+
+                <!-- SHUFFLED: 02 -->
+
+                <button class="timeline-memory" data-memory="2" type="button">
+                    <span class="timeline-memory-number">FRAGMENT 02</span>
+                    <img src="assets/images/archive-02.png" alt="Forklift Obby screenshot">
+                    <strong>THE ROBLOX ADVENTURE</strong>
+                    <span class="timeline-memory-arrow">↗</span>
+                </button>
+
+
+                <!-- SHUFFLED: 05 -->
+
+                <button class="timeline-memory" data-memory="5" type="button">
+                    <span class="timeline-memory-number">FRAGMENT 05</span>
+                    <img src="assets/images/archive-05.png" alt="Handmade leaf rose">
+                    <strong>A LITTLE GIFT FROM NATURE</strong>
+                    <span class="timeline-memory-arrow">↗</span>
+                </button>
+
+
+                <!-- SHUFFLED: 01 -->
+
+                <button class="timeline-memory" data-memory="1" type="button">
+                    <span class="timeline-memory-number">FRAGMENT 01</span>
+                    <img src="assets/images/archive-01.png" alt="Roblox conversation screenshot">
+                    <strong>THE REDBULL DUO</strong>
+                    <span class="timeline-memory-arrow">↗</span>
+                </button>
+
+
+                <!-- SHUFFLED: 03 -->
+
+                <button class="timeline-memory" data-memory="3" type="button">
+                    <span class="timeline-memory-number">FRAGMENT 03</span>
+                    <img src="assets/images/archive-03.jpg" alt="Tree photographed during a walk">
+                    <strong>A LITTLE PIECE OF MY WORLD</strong>
+                    <span class="timeline-memory-arrow">↗</span>
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- ACTIONS -->
+
+        <div class="timeline-actions">
+
+            <button id="timeline-reset" class="timeline-reset-button">
+                ↺ RESET
+            </button>
+
+            <button id="timeline-submit" class="timeline-submit-button">
+                CHECK TIMELINE <span>→</span>
+            </button>
+
+        </div>
+
+        <p class="timeline-footer">
+            THE ARCHIVES · CHRONOLOGICAL RECONSTRUCTION
+        </p>
+
+    </div>
+
+</div>
+
+                        </div>
+
+
+                        <!-- OBJECTIVE 02 COMPLETION -->
+                        <div class="mission-completion-panel" id="mission-02-timeline-completion" hidden>
+
+                            <span class="story-chapter">THE TIMELINE · OBJECTIVE 02</span>
+
+                            <h3>History Restored</h3>
+
+                            <div class="story-divider"></div>
+
+                            <p class="completion-message">
+                                Every fragment found.
+                                Every moment back in its place.
+                                The archives are complete.
+                            </p>
+
+                            <button class="story-next-button" data-mission-02-completion-back>
+                                RETURN TO OBJECTIVES <span>→</span>
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- MISSION 02 COMPLETION -->
+<div class="mission-completion-panel" id="mission-02-final-completion" hidden>
+
+    <span class="story-chapter">
+        EVENT MILESTONE · MISSION 02
+    </span>
+
+    <h3>The Archives Complete</h3>
+
+    <div class="story-divider"></div>
+
+    <p class="completion-message">
+        The fragments have been recovered.
+        The timeline has been restored.
+        What once lived between messages now
+        has a place in the archives.
+    </p>
+
+    <!-- UNLOCKED COLLECTIBLE -->
+    <div class="mission-collectible-reward">
+
+        <span class="collectible-unlock-label">
+             EXCLUSIVE COLLECTIBLE UNLOCKED
+        </span>
+
+        <img
+            src="assets/icons/morellonomicon.jpg"
+            alt="The Archives Morellonomicon collectible"
+        >
+
+
+    </div>
+
+    <button class="story-next-button" data-mission-02-back>
+        RETURN TO OBJECTIVES <span>→</span>
+    </button>
+
+</div>
+                </div>
+
+            </section>
+<!-- MISSION 03 — THE DUO -->
+<section class="client-page other-page" id="page-mission-03">
+
+    <div class="mission-detail">
+
+        <!-- MISSION HEADER -->
+        <div class="mission-detail-header">
+
+            <button class="mission-back-button" data-page="missions">
+                ← BACK TO MISSIONS
+            </button>
+
+            <span class="section-kicker">SPECIAL EVENT · MISSION 03</span>
+            <h2>THE DUO</h2>
+            <p>Two players. One team. Your own story on the Rift.</p>
+
+        </div>
+
+
+        <!-- OBJECTIVES SCREEN -->
+        <div class="mission-screen active" id="mission-03-objectives-screen">
+
+            <div class="mission-hero">
+
+                <div class="mission-hero-overlay"></div>
+
+                <div class="mission-hero-content">
+
+                    <span>CHAPTER THREE</span>
+
+                    <h3>Partners in the Rift</h3>
+
+                    <p>
+                        Every great team starts somewhere.
+                        Choose your champions, customize your builds,
+                        and create the ultimate duo.
+                    </p>
+
+                    <span class="mission-hero-label">
+                        TWO CHAMPIONS · ONE DUO
+                    </span>
+
+                </div>
+
+            </div>
+
+
+ <!-- MISSION OBJECTIVES -->
+<div class="mission-objectives">
+
+    <div class="mission-objective-heading">
+        <span>MISSION OBJECTIVES</span>
+        <span id="mission-03-progress">0 / 3 COMPLETED</span>
+    </div>
+
+    <div class="mission-stage-list">
+
+        <!-- OBJECTIVE 01 -->
+        <article class="mission-stage"
+                 data-mission-03-open="1">
+
+            <span class="stage-number">01</span>
+
+            <div>
+                <strong>THE DRAFT</strong>
+                <small>Choose your champions, positions and skins.</small>
+            </div>
+
+            <span class="stage-status">AVAILABLE</span>
+
+        </article>
+
+        <!-- OBJECTIVE 02 -->
+        <article class="mission-stage locked"
+                 data-mission-03-open="2">
+
+            <span class="stage-number">02</span>
+
+            <div>
+                <strong>THE FORGE</strong>
+                <small>Prepare your champions with runes, spells and items.</small>
+            </div>
+
+            <span class="stage-status">LOCKED</span>
+
+        </article>
+
+        <!-- OBJECTIVE 03 -->
+        <article class="mission-stage locked"
+                 data-mission-03-open="3">
+
+            <span class="stage-number">03</span>
+
+            <div>
+                <strong>SEAL THE DUO</strong>
+                <small>Review your builds, name your duo and seal your team.</small>
+            </div>
+
+            <span class="stage-status">LOCKED</span>
+
+        </article>
+
+    </div>
+
+</div>
+
+    <div class="mission-reward-preview">
+
+        <img
+            src="assets/icons/True_Love_full.png"
+            alt="The Duo"
+            class="mission-reward-image"
+        >
+
+        <div class="reward-details">
+            <strong>THE KEEPSAKE</strong>
+            <small>Exclusive anniversary collectible</small>
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- OBJECTIVE 01 — BUILD YOUR DUO -->
+
+<div class="mission-screen" id="mission-03-story-1">
+
+    <div class="mission-story-panel">
+
+        <span class="story-chapter">
+            CHAPTER THREE · THE DUO
+        </span>
+
+        <h3>Two Players. One Team.</h3>
+
+        <div class="story-divider"></div>
+
+        <p>
+            Every great duo has a story. This one is ours.
+        </p>
+
+        <p>
+            Two players who found their way onto the same team,
+            each with a champion to call their own.
+            Now it's time to bring that team to life.
+        </p>
+
+        <p>
+            Choose our champions, find the skins that suit us,
+            and create a duo that feels like us.
+        </p>
+
+        <p class="timeline-intro-highlight">
+            Our picks. Our playstyle. Our little corner of the Rift.
+        </p>
+
+
+        <!-- DUO BUILDER -->
+
+        <div id="mission-03-duo-builder">
+
+
+            <!-- SUMMONER NAME SELECTION -->
+
+            <div class="duo-builder-screen" id="duo-name-selection">
+
+                <span class="story-chapter">
+                    THE DUO · MEET YOUR SUMMONERS
+                </span>
+
+                <h4>Who Will Enter the Rift?</h4>
+
+                <p>
+                    Every great duo begins with two summoners.
+                    Give each player a name before choosing your champions.
+                </p>
+
+                <div class="duo-name-input-wrapper">
+
+                    <label for="duo-player-one-name-input">
+                        PLAYER ONE · FIRST SUMMONER
+                    </label>
+
+                    <input
+                        type="text"
+                        id="duo-player-one-name-input"
+                        placeholder="Enter Player One's name..."
+                        maxlength="25"
+                        autocomplete="off"
+                    >
+
+                </div>
+
+                <div class="duo-name-input-wrapper">
+
+                    <label for="duo-player-two-name-input">
+                        PLAYER TWO · SECOND SUMMONER
+                    </label>
+
+                    <input
+                        type="text"
+                        id="duo-player-two-name-input"
+                        placeholder="Enter Player Two's name..."
+                        maxlength="25"
+                        autocomplete="off"
+                    >
+
+                </div>
+
+                <button class="story-next-button" id="duo-name-continue">
+                    BEGIN THE DRAFT <span>→</span>
+                </button>
+
+            </div>
+
+
+            <!-- PLAYER ONE — ROLE SELECTION -->
+
+            <div class="duo-builder-screen" id="duo-role-selection" hidden>
+
+                <span class="story-chapter" id="duo-player-one-champion-chapter">
+                    CHAMPION DRAFT · PLAYER ONE
+                </span>
+
+                <h4>Where Will You Play?</h4>
+
+                <p>
+                    Before choosing your champion, every player needs
+                    a position.
+                </p>
+
+                <p>
+                    Top, Jungle, Middle, Bottom or Support —
+                    choose where you'll take your place on the Rift.
+                    Your choice will help shape the duo we're about to build.
+                </p>
+
+                <div class="duo-role-grid">
+
+                    <button class="duo-role-card" data-role="top">
+                        <img src="assets/images/Top_icon.png"
+                             class="duo-role-icon" alt="Top">
+                        <strong>TOP</strong>
+                    </button>
+
+                    <button class="duo-role-card" data-role="jungle">
+                        <img src="assets/images/Jungle_icon.png"
+                             class="duo-role-icon" alt="Jungle">
+                        <strong>JUNGLE</strong>
+                    </button>
+
+                    <button class="duo-role-card" data-role="middle">
+                        <img src="assets/images/Middle_icon.png"
+                             class="duo-role-icon" alt="Middle">
+                        <strong>MID</strong>
+                    </button>
+
+                    <button class="duo-role-card" data-role="bottom">
+                        <img src="assets/images/Bottom_icon.png"
+                             class="duo-role-icon" alt="Bottom">
+                        <strong>BOTTOM</strong>
+                    </button>
+
+                    <button class="duo-role-card" data-role="support">
+                        <img src="assets/images/120px-Support_icon.webp"
+                             class="duo-role-icon" alt="Support">
+                        <strong>SUPPORT</strong>
+                    </button>
+
+                </div>
+
+                <button
+                    class="story-next-button duo-role-continue"
+                    id="duo-role-continue"
+                    hidden
+                >
+                    CONTINUE TO CHAMPION SELECT <span>→</span>
+                </button>
+
+                <p class="duo-role-hint">
+                    Your position is a starting point, not a restriction.
+                    Every champion remains available to you.
+                </p>
+
+            </div>
+
+
+            <!-- PLAYER ONE — CHAMPION SELECTION -->
+
+            <div class="duo-builder-screen" id="duo-champion-selection" hidden>
+
+                <span class="story-chapter" id="duo-player-one-chapter">
+                    CHAMPION DRAFT · PLAYER ONE
+                </span>
+
+                <h4>Choose Your Champion</h4>
+
+                <p>
+                    The Rift is waiting. Which champion will you bring to our team?
+                </p>
+
+                <div class="duo-champion-roles">
+
+                    <button class="duo-champion-role active" data-filter="all">
+                        ALL
+                    </button>
+
+                    <button class="duo-champion-role" data-filter="top">
+                        TOP
+                    </button>
+
+                    <button class="duo-champion-role" data-filter="jungle">
+                        JUNGLE
+                    </button>
+
+                    <button class="duo-champion-role" data-filter="middle">
+                        MID
+                    </button>
+
+                    <button class="duo-champion-role" data-filter="bottom">
+                        BOTTOM
+                    </button>
+
+                    <button class="duo-champion-role" data-filter="support">
+                        SUPPORT
+                    </button>
+
+                </div>
+
+                <div class="duo-champion-search">
+                    <input
+                        type="text"
+                        id="duo-champion-search"
+                        placeholder="Search for a champion..."
+                        autocomplete="off"
+                    >
+                </div>
+
+                <div class="duo-champion-grid" id="duo-champion-grid">
+
+                    <p class="duo-champion-loading">
+                        Summoning the champions...
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- PLAYER ONE — SKIN SELECTION -->
+
+            <div class="duo-builder-screen" id="duo-skin-selection" hidden>
+
+                <span class="story-chapter" id="duo-player-one-skin-chapter">
+                    CHAMPION DRAFT · PLAYER ONE
+                </span>
+
+                <h4>Choose Your Skin</h4>
+
+                <p>
+                    Every champion has a different look.
+                    Which one will represent you on the Rift?
+                </p>
+
+                <div id="duo-skin-preview"></div>
+
+                <div class="duo-skin-grid" id="duo-skin-grid">
+
+                    <p class="duo-champion-loading">
+                        Preparing available skins...
+                    </p>
+
+                </div>
+
+                <button
+                    class="story-next-button duo-skin-continue"
+                    id="duo-skin-continue"
+                    hidden
+                >
+                    CONFIRM CHAMPION <span>→</span>
+                </button>
+
+            </div>
+
+
+            <!-- PLAYER ONE — CHAMPION REVEAL -->
+
+            <div class="duo-builder-screen" id="duo-player-one-reveal" hidden>
+
+                <span class="story-chapter" id="duo-player-one-reveal-chapter">
+                    CHAMPION DRAFT · PLAYER ONE
+                </span>
+
+                <h4>Champion Locked In</h4>
+
+                <p>
+                    Your champion has answered the call.
+                    This is who will stand beside you on the Rift.
+                </p>
+
+                <div class="duo-player-reveal-card">
+
+                    <span class="duo-player-reveal-label">
+                        PLAYER ONE · LOCKED IN
+                    </span>
+
+                    <div id="duo-player-one-splash"></div>
+
+                    <h3 id="duo-player-one-name">Champion Name</h3>
+
+                    <p id="duo-player-one-skin">Selected Skin</p>
+
+                </div>
+
+                <button class="story-next-button" id="duo-player-one-continue">
+                    CHOOSE PLAYER TWO <span>→</span>
+                </button>
+
+            </div>
+
+
+            <!-- PLAYER TWO — ROLE SELECTION -->
+
+            <div class="duo-builder-screen" id="duo-player-two-role-selection" hidden>
+
+                <span class="story-chapter" id="duo-player-two-role-chapter">
+                    CHAMPION DRAFT · PLAYER TWO
+                </span>
+
+                <h4>Where Will You Play?</h4>
+
+                <p>
+                    Every great duo needs two champions.
+                    It's time to choose your place on the Rift.
+                </p>
+
+                <p>
+                    Top, Jungle, Middle, Bottom or Support —
+                    where will you join your teammate?
+                </p>
+
+                <div class="duo-role-grid">
+
+                    <button class="duo-role-card duo-player-two-role-card" data-role="top">
+                        <img src="assets/images/Top_icon.png" class="duo-role-icon" alt="Top">
+                        <strong>TOP</strong>
+                    </button>
+
+                    <button class="duo-role-card duo-player-two-role-card" data-role="jungle">
+                        <img src="assets/images/Jungle_icon.png" class="duo-role-icon" alt="Jungle">
+                        <strong>JUNGLE</strong>
+                    </button>
+
+                    <button class="duo-role-card duo-player-two-role-card" data-role="middle">
+                        <img src="assets/images/Middle_icon.png" class="duo-role-icon" alt="Middle">
+                        <strong>MID</strong>
+                    </button>
+
+                    <button class="duo-role-card duo-player-two-role-card" data-role="bottom">
+                        <img src="assets/images/Bottom_icon.png" class="duo-role-icon" alt="Bottom">
+                        <strong>BOTTOM</strong>
+                    </button>
+
+                    <button class="duo-role-card duo-player-two-role-card" data-role="support">
+                        <img src="assets/images/120px-Support_icon.webp" class="duo-role-icon" alt="Support">
+                        <strong>SUPPORT</strong>
+                    </button>
+
+                </div>
+
+                <button
+                    class="story-next-button duo-role-continue"
+                    id="duo-player-two-role-continue"
+                    hidden
+                >
+                    CONTINUE TO CHAMPION SELECT <span>→</span>
+                </button>
+
+                <p class="duo-role-hint">
+                    Your position is a starting point, not a restriction.
+                    Every champion remains available to you.
+                </p>
+
+            </div>
+
+
+            <!-- PLAYER TWO — CHAMPION SELECTION -->
+
+            <div class="duo-builder-screen" id="duo-player-two-champion-selection" hidden>
+
+                <span class="story-chapter" id="duo-player-two-champion-chapter">
+                    CHAMPION DRAFT · PLAYER TWO
+                </span>
+
+                <h4>Choose Your Champion</h4>
+
+                <p>
+                    The Rift is waiting. Which champion will you bring to our team?
+                </p>
+
+                <div class="duo-champion-roles">
+
+                    <button class="duo-champion-role duo-player-two-champion-role active" data-filter="all">
+                        ALL
+                    </button>
+
+                    <button class="duo-champion-role duo-player-two-champion-role" data-filter="top">
+                        TOP
+                    </button>
+
+                    <button class="duo-champion-role duo-player-two-champion-role" data-filter="jungle">
+                        JUNGLE
+                    </button>
+
+                    <button class="duo-champion-role duo-player-two-champion-role" data-filter="middle">
+                        MID
+                    </button>
+
+                    <button class="duo-champion-role duo-player-two-champion-role" data-filter="bottom">
+                        BOTTOM
+                    </button>
+
+                    <button class="duo-champion-role duo-player-two-champion-role" data-filter="support">
+                        SUPPORT
+                    </button>
+
+                </div>
+
+                <div class="duo-champion-search">
+                    <input
+                        type="text"
+                        id="duo-player-two-champion-search"
+                        placeholder="Search for a champion..."
+                        autocomplete="off"
+                    >
+                </div>
+
+                <div class="duo-champion-grid" id="duo-player-two-champion-grid">
+
+                    <p class="duo-champion-loading">
+                        Summoning the champions...
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- PLAYER TWO — SKIN SELECTION -->
+
+            <div class="duo-builder-screen" id="duo-player-two-skin-selection" hidden>
+
+                <span class="story-chapter" id="duo-player-two-skin-chapter">
+                    CHAMPION DRAFT · PLAYER TWO
+                </span>
+
+                <h4>Choose Your Skin</h4>
+
+                <p>
+                    Every champion has a different look.
+                    Which one will represent you on the Rift?
+                </p>
+
+                <div id="duo-player-two-skin-preview"></div>
+
+                <div class="duo-skin-grid" id="duo-player-two-skin-grid">
+
+                    <p class="duo-champion-loading">
+                        Preparing available skins...
+                    </p>
+
+                </div>
+
+                <button
+                    class="story-next-button duo-skin-continue"
+                    id="duo-player-two-skin-continue"
+                    hidden
+                >
+                    CONFIRM CHAMPION <span>→</span>
+                </button>
+
+            </div>
+
+
+            <!-- FINAL DUO REVEAL -->
+
+            <div class="duo-builder-screen" id="duo-final-reveal" hidden>
+
+                <span class="story-chapter">
+                    THE DUO · BOTH SUMMONERS
+                </span>
+
+                <h4>The Duo Is Forged</h4>
+
+                <p>
+                    Two summoners. Two champions.
+                    One team ready to take on the Rift.
+                </p>
+
+                <div class="duo-final-reveal-grid">
+
+                    <div class="duo-player-reveal-card">
+
+                        <span class="duo-player-reveal-label" id="duo-final-player-one-label">
+                            PLAYER ONE
+                        </span>
+
+                        <div id="duo-final-player-one-splash"></div>
+
+                        <h3 id="duo-final-player-one-name">Summoner One</h3>
+
+                        <p id="duo-final-player-one-champion">Champion</p>
+
+                        <p id="duo-final-player-one-skin">Selected Skin</p>
+
+                        <p id="duo-final-player-one-role">Role</p>
+
+                    </div>
+
+                    <div class="duo-player-reveal-card">
+
+                        <span class="duo-player-reveal-label" id="duo-final-player-two-label">
+                            PLAYER TWO
+                        </span>
+
+                        <div id="duo-final-player-two-splash"></div>
+
+                        <h3 id="duo-final-player-two-name">Summoner Two</h3>
+
+                        <p id="duo-final-player-two-champion">Champion</p>
+
+                        <p id="duo-final-player-two-skin">Selected Skin</p>
+
+                        <p id="duo-final-player-two-role">Role</p>
+
+                    </div>
+
+                </div>
+
+                <button class="story-next-button" id="duo-final-continue">
+                    FORGE YOUR BUILDS <span>→</span>
+                </button>
+
+            </div>
+
+        </div>
+        <!-- END DUO BUILDER -->
+
+    </div>
+    <!-- END MISSION STORY PANEL -->
+
+</div>
+<!-- END OBJECTIVE 01 -->
+
+
+
+
+<!-- OBJECTIVE 02 — FORGE YOUR BUILDS -->
+
+<div class="mission-screen" id="mission-03-story-2">
+
+    <!-- FORGE INTRODUCTION -->
+
+    <div class="mission-story-panel" id="duo-forge-introduction">
+
+        <span class="story-chapter">
+            CHAPTER THREE · OBJECTIVE 02
+        </span>
+
+        <h3>Forge Your Builds</h3>
+
+        <div class="story-divider"></div>
+
+        <p>
+            A champion is only as strong as the choices behind them.
+        </p>
+
+        <p>
+            Our champions have been chosen.
+            Now it's time to prepare them for battle.
+        </p>
+
+        <p>
+            Every rune, every spell and every item
+            has a purpose. Together, they shape the way
+            a champion enters the Rift.
+        </p>
+
+        <p class="timeline-intro-highlight">
+            Two champions. Two builds. One strategy.
+        </p>
+
+        <button class="story-next-button" id="duo-builds-begin">
+            BEGIN THE FORGE <span>→</span>
+        </button>
+
+    </div>
+
+
+    <!-- DUO BUILD CONFIGURATOR -->
+
+    <div class="mission-story-panel" id="duo-build-configurator" hidden>
+
+        <span class="story-chapter">
+            THE FORGE · BUILD YOUR CHAMPIONS
+        </span>
+
+        <h3>Prepare for Battle</h3>
+
+        <div class="story-divider"></div>
+
+        <p>
+            Your champions are ready.
+            Now it's time to decide how they will fight.
+        </p>
+
+
+        <!-- PLAYER ONE BUILD -->
+
+        <div class="duo-build-player" id="duo-player-one-build">
+
+            <span class="story-chapter">
+                PLAYER ONE · BUILD CONFIGURATION
+            </span>
+
+            <h4 id="duo-build-player-one-name">Player One</h4>
+
+            <div id="duo-build-player-one-champion">
+                <!-- Champion details will appear here -->
+            </div>
+
+
+            <!-- PLAYER ONE RUNES -->
+
+            <div class="duo-build-section" id="duo-player-one-runes">
+
+                <h5>Choose Your Runes</h5>
+
+                <p>
+                    Every champion needs a strategy.
+                    Choose the runes that will define your playstyle.
+                </p>
+
+                <button class="story-next-button" id="duo-player-one-runes-begin">
+                    CHOOSE RUNES <span>→</span>
+                </button>
+
+                <div id="duo-player-one-rune-selection" hidden>
+                    <!-- Rune choices will appear here -->
+                </div>
+
+            </div>
+
+
+            <!-- PLAYER ONE SUMMONER SPELLS -->
+
+            <div class="duo-build-section" id="duo-player-one-summoner-spells">
+
+                <h5>Choose Your Summoner Spells</h5>
+
+                <p>
+                    Two spells. Two opportunities to turn the fight.
+                    Choose the spells that will accompany your champion.
+                </p>
+
+                <button class="story-next-button" id="duo-player-one-spells-begin">
+                    CHOOSE SUMMONER SPELLS <span>→</span>
+                </button>
+
+                <div id="duo-player-one-spell-selection" hidden>
+                    <!-- Summoner spell choices will appear here -->
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- PLAYER TWO BUILD -->
+
+        <div class="duo-build-player" id="duo-player-two-build" hidden>
+
+            <span class="story-chapter">
+                PLAYER TWO · BUILD CONFIGURATION
+            </span>
+
+            <h4 id="duo-build-player-two-name">Player Two</h4>
+
+            <div id="duo-build-player-two-champion">
+                <!-- Champion details will appear here -->
+            </div>
+
+
+            <!-- PLAYER TWO RUNES -->
+
+            <div class="duo-build-section" id="duo-player-two-runes">
+
+                <h5>Choose Your Runes</h5>
+
+                <p>
+                    Every champion needs a strategy.
+                    Choose the runes that will define your playstyle.
+                </p>
+
+                <button class="story-next-button" id="duo-player-two-runes-begin">
+                    CHOOSE RUNES <span>→</span>
+                </button>
+
+                <div id="duo-player-two-rune-selection" hidden>
+                    <!-- Rune choices will appear here -->
+                </div>
+
+            </div>
+
+
+            <!-- PLAYER TWO SUMMONER SPELLS -->
+
+            <div class="duo-build-section" id="duo-player-two-summoner-spells">
+
+                <h5>Choose Your Summoner Spells</h5>
+
+                <p>
+                    Two spells. Two opportunities to change the course of battle.
+                    Choose the spells your champion will carry into the Rift.
+                </p>
+
+                <button class="story-next-button" id="duo-player-two-spells-begin">
+                    CHOOSE SUMMONER SPELLS <span>→</span>
+                </button>
+
+                <div id="duo-player-two-spell-selection" hidden>
+                    <!-- Summoner spell choices will appear here -->
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- OBJECTIVE 03 — THE DUO -->
+
+<div class="mission-screen" id="mission-03-story-3">
+
+    <div class="mission-story-panel" id="duo-inventory-introduction">
+
+        <span class="story-chapter">
+            CHAPTER THREE · OBJECTIVE 03
+        </span>
+
+        <h3>The Duo</h3>
+
+        <div class="story-divider"></div>
+
+        <p>
+            Two champions have been chosen.
+            Their runes have been forged.
+            Their spells are ready.
+        </p>
+
+        <p>
+            But no battle is complete without the right equipment.
+            It's time to prepare both inventories.
+        </p>
+
+        <p class="timeline-intro-highlight">
+            Two champions. Twelve items. One unstoppable duo.
+        </p>
+
+        <button class="story-next-button" id="duo-inventory-begin">
+            BUILD OUR INVENTORIES <span>→</span>
+        </button>
+
+    </div>
+
+    <div class="mission-story-panel" id="duo-inventory-configurator" hidden>
+
+        <span class="story-chapter">
+            THE DUO · INVENTORY BUILDER
+        </span>
+
+        <h3>Choose Your Equipment</h3>
+
+        <div class="story-divider"></div>
+
+        <p>
+            Every item has a purpose.
+            Choose six items for each champion.
+        </p>
+
+        <div id="duo-player-one-inventory">
+            <!-- Player One inventory will appear here -->
+        </div>
+
+        <div id="duo-player-two-inventory" hidden>
+            <!-- Player Two inventory will appear here -->
+        </div>
+
+    </div>
+
+    <div class="mission-story-panel" id="duo-final-review" hidden>
+        <!-- Final build review will appear here -->
+    </div>
+
+
+</div>
+<!-- END OBJECTIVE 03 / MISSION SCREEN -->
+
+
+<!-- MISSION 03 COMPLETION -->
+<div class="mission-completion-panel" id="mission-03-final-completion" hidden>
+
+    <span class="story-chapter">
+        EVENT MILESTONE · MISSION 03
+    </span>
+
+    <h3>The Perfect Duo</h3>
+
+    <div class="story-divider"></div>
+
+    <p class="completion-message">
+        Two champions have found their place.
+        Their builds are forged, their paths are joined.
+        The Rift is no longer faced alone.
+        Together, they make the perfect duo.
+    </p>
+
+    <div class="mission-collectible-reward">
+
+        <span class="collectible-unlock-label">
+            EXCLUSIVE COLLECTIBLE UNLOCKED
+        </span>
+
+        <img
+            src="assets/icons/True_Love_full.png"
+            alt="The Perfect Duo collectible"
+        >
+
+    </div>
+
+    <button class="story-next-button" data-mission-03-back>
+        RETURN TO OBJECTIVES <span>→</span>
+    </button>
+
+</div>
+
+</div>
+<!-- END MISSION DETAIL -->
+
+</section>
+<!-- END MISSION 03 -->
+
+<!-- END MISSION 03 -->
+
+            <!-- NEWS PAGE -->
+            <section class="client-page other-page" id="page-news">
+
+                <span class="section-kicker">EVENT UPDATES</span>
+
+                <h2>Latest News</h2>
+
+                <p>All the latest announcements from your anniversary event.</p>
+
+            </section>
+
+        </main>
+
+
+        <!-- RIGHT SOCIAL PANEL -->
+        <aside class="social-panel">
+
+            <div class="social-header">
+                <span>SOCIAL</span>
+            </div>
+
+
+            <div class="social-profile">
+
+                <img src="assets/champions/zeri-icon.png" alt="Summoner">
+
+                <div class="social-user-info">
+                    <strong>love yourz</strong>
+                    <span><i></i> Online</span>
+                </div>
+
+                <span class="profile-menu">⌄</span>
+
+            </div>
+
+
+            <div class="social-search">
+                <span>⌕</span>
+                <span>Search friends</span>
+                <span>☰</span>
+            </div>
+
+
+<!-- FAVORITES -->
+<div class="social-category">
+    <span>FAVORITES</span>
+    <span>1 / 1</span>
+</div>
+
+<div class="friend-entry">
+    <div class="friend-avatar yuumi-avatar">
+
+        <button
+            class="poro-hidden poro-duo-reward"
+            data-poro="6"
+            type="button"
+            aria-label="Find hidden Poro"
+        >
+            <img src="assets/images/poro.png" alt="">
+        </button>
+
+        <img src="assets/champions/yuumi-icon.png" alt="Yuumi">
+        <i></i>
+    </div>
+
+    <div class="friend-info">
+        <strong>velauk</strong>
+        <span>In your heart</span>
+    </div>
+</div>
+
+
+<!-- GENERAL -->
+<div class="social-category">
+    <span>GENERAL</span>
+    <span>0 / 4</span>
+</div>
+
+<div class="friend-entry offline">
+    <div class="friend-avatar">
+        <img src="assets/champions/basic-icon.png" alt="Basic">
+        <i></i>
+    </div>
+
+    <div class="friend-info">
+        <strong>rainy windows</strong>
+        <span>Offline</span>
+    </div>
+   
+</div>
+<div class="friend-entry offline">
+    <div class="friend-avatar">
+        <img src="assets/champions/basic-icon.png" alt="Basic">
+        <i></i>
+    </div>
+ <div class="friend-info">
+        <strong>ADKING</strong>
+        <span>Offline</span>
+    </div>
+    </div>
+    <div class="friend-entry offline">
+    <div class="friend-avatar">
+        <img src="assets/champions/basic-icon.png" alt="Basic">
+        <i></i>
+    </div>
+ <div class="friend-info">
+        <strong>koi</strong>
+        <span>Offline</span>
+    </div>
+       </div>
+
+        </aside>
+
+    </div>
+    <!-- END .client-body -->
+
+</div>
+<!-- END .league-client -->
+
+
+<!-- THE FORBIDDEN QUEST — STANDALONE WINDOW -->
+<div class="forbidden-quest-overlay" id="forbidden-quest-overlay">
+
+    <button class="collectible-close" id="close-forbidden-quest">
+        ✕
+    </button>
+
+    
+<div class="forbidden-quest-content" id="forbidden-intro">
+
+    <span class="reveal-kicker">CLASSIFIED · 004</span>
+
+    <h2>THE FORBIDDEN QUEST</h2>
+
+    <p class="reveal-date">ACCESS GRANTED · UNKNOWN ORIGIN</p>
+
+    <div class="forbidden-divider"></div>
+
+    <h3>You weren't supposed to find this.</h3>
+
+    <p>
+        A challenge has been prepared.
+        Only those worthy of the title may proceed.
+    </p>
+
+    <div class="forbidden-quest-requirements">
+        <span>15 QUESTIONS</span>
+        <span>12 CORRECT ANSWERS REQUIRED</span>
+        <span>NO HINTS · NO SHORTCUTS</span>
+    </div>
+
+    <button class="forbidden-begin-button" id="begin-forbidden-quest">
+        BEGIN CHALLENGE
+    </button>
+
+    <span class="letter-footer">
+        THE RIFT · CLASSIFIED ARCHIVE
+    </span>
+
+</div>
+
+
+<!-- QUIZ SCREEN -->
+
+<div class="forbidden-quiz-screen" id="forbidden-quiz-screen">
+
+    <div class="forbidden-quiz-header">
+
+        <span class="reveal-kicker">THE RIFT · CLASSIFIED ARCHIVE</span>
+
+        <h2>THE FORBIDDEN QUEST</h2>
+
+        <span class="forbidden-quiz-subtitle">
+            KNOWLEDGE VERIFICATION PROTOCOL
+        </span>
+
+    </div>
+
+
+    <div class="forbidden-quiz-status">
+
+        <span id="forbidden-question-count">QUESTION 01 / 15</span>
+
+    </div>
+
+
+    <div class="forbidden-quiz-progress">
+        <div id="forbidden-quiz-progress-fill"></div>
+    </div>
+
+
+    <div class="forbidden-question-panel">
+
+        <span class="forbidden-question-category" id="forbidden-question-category">
+            CHAMPION MECHANICS
+        </span>
+
+        <h3 id="forbidden-question-text">
+            Question will appear here.
+        </h3>
+
+        <div class="forbidden-answer-list" id="forbidden-answer-list">
+
+            <!-- Answer options will be generated by JavaScript -->
+
+        </div>
+
+    </div>
+
+
+    <div class="forbidden-quiz-footer">
+
+        <span id="forbidden-quiz-score">CORRECT ANSWERS: 00</span>
+
+        <button id="forbidden-confirm-answer" disabled>
+            CONFIRM ANSWER
+        </button>
+
+    </div>
+
+    <span class="letter-footer">
+        THE RIFT · NO SECOND CHANCES
+    </span>
+
+</div>
+
+</div>
+<script src="js/app.js"></script>
+<script src="js/missions.js"></script>
+
+</body>
+</html>
+
